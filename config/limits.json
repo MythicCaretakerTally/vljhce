@@ -1,0 +1,12 @@
+{
+  "perNameCapPct": 8,
+  "perSectorCapPct": 25,
+  "perThemeCapPct": 30,
+  "factorTiltCapPct": 50,
+  "addTranchesMax": 3,
+  "monthlyTurnoverBudgetPct": 10,
+  "twoKeyThresholdKrw": 5000000,
+  "reentryCooldownMonths": 6,
+  "disagreementWeightK": 0.8,
+  "earningsBlackout": { "daysBefore": 5, "daysAfter": 2 }
+}

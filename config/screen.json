@@ -1,0 +1,20 @@
+{
+  "momentumTopFraction": 0.3,
+  "trendDays": 200,
+  "volWindowDays": 63,
+  "volExcludeTopFraction": 0.1,
+  "amihudWindowDays": 63,
+  "amihudTopFraction": 0.5,
+  "liquidityFloor": { "kr": 1000000000, "us": 50000000, "coin": 1000000 },
+  "liquidityWindowDays": 21,
+  "epMin": 0.03,
+  "roeMin": 0.08,
+  "roeFloor3yMin": 0.0,
+  "pbPercentileMax": 0.7,
+  "vetoes": {
+    "accrualsRatioMax": 0.1,
+    "assetGrowthTopFraction": 0.1,
+    "interestCoverageMin": 3,
+    "netIssuanceMax": 0.05
+  }
+}

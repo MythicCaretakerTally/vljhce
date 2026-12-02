@@ -1,0 +1,122 @@
+<!-- 📡 Signals → https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agentic Investment Pool — Operator Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://unpkg.com/three@0.161.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="masthead reveal">
+    <div class="mast-left">
+      <span class="mark">◈</span>
+      <h1>AGENTIC INVESTMENT POOL</h1>
+      <span class="sub">operator console · paper</span>
+    </div>
+    <div class="mast-right" id="mast-chips"><!-- plan hash / model chips --></div>
+  </header>
+
+  <section class="review reveal" aria-labelledby="review-title">
+    <div class="section-head">
+      <h2 id="review-title">Portfolio review pack — read-only</h2>
+      <p class="hint">Point-in-time evidence and bounded recommendations only. No approval or execution controls exist on this page.</p>
+    </div>
+    <div id="review-body"><!-- generated from PortfolioReviewPack --></div>
+  </section>
+
+  <section class="pipeline reveal" aria-labelledby="pipeline-title">
+    <div class="section-head">
+      <h2 id="pipeline-title">Workflow — capital crosses one gate only</h2>
+      <p class="hint">D stages flow. ND drafts (capped at T1). The amber ring is the human — nothing fills without it.</p>
+    </div>
+    <div class="scene-wrap">
+      <canvas id="pipeline-canvas" aria-label="3D visualization of the nine-stage pipeline"></canvas>
+      <div class="stage-rail" id="stage-rail"><!-- stage labels --></div>
+    </div>
+    <div class="stage-detail mono" id="stage-detail">hover a stage</div>
+  </section>
+
+  <section class="orders reveal" aria-labelledby="orders-title">
+    <div class="section-head">
+      <h2 id="orders-title">이번 달 주문표 — 무엇을 얼마에 사고, 얼마가 되면 판다</h2>
+      <p class="hint mono" id="orders-meta"></p>
+    </div>
+    <div class="order-sheet-wrap">
+      <table class="order-sheet" id="order-sheet"><!-- generated --></table>
+    </div>
+    <p class="fine" id="orders-foot"></p>
+  </section>
+
+  <section class="guide reveal" aria-labelledby="guide-title">
+    <div class="section-head">
+      <h2 id="guide-title">초보자 가이드 — 무엇을, 왜</h2>
+      <p class="hint">아래 설명은 위 데이터에서 자동 생성됩니다. 이 화면의 어떤 것도 자동으로 매매되지 않습니다 — 사람이 승인해야만 주문이 나갑니다.</p>
+    </div>
+    <div class="guide-grid" id="guide-body"><!-- generated --></div>
+  </section>
+
+  <main class="console">
+    <section class="chart-col">
+      <div class="chart-panel reveal" aria-labelledby="chart-title">
+        <div class="section-head">
+          <h2 id="chart-title">Price · 예측 시나리오 · plan bands</h2>
+          <p class="hint mono" id="chart-meta"></p>
+        </div>
+        <canvas id="fan-chart" aria-label="Price history with realistic scenario projections and plan bands"></canvas>
+        <div class="legend mono" id="chart-legend"></div>
+      </div>
+
+      <div class="duo">
+        <article class="card reveal" id="card-implied">
+          <h3>Implied expectations <span class="tag d">S3.5 · D</span></h3>
+          <div class="dials" id="implied-dials"></div>
+          <p class="fine">what the CURRENT price already assumes — the debate argues against this number</p>
+        </article>
+
+        <article class="card reveal" id="card-debate">
+          <h3>Debate verdict <span class="tag nd">S4 · ND→T1</span></h3>
+          <div id="debate-body"></div>
+        </article>
+      </div>
+
+      <article class="card reveal" id="card-gaps">
+        <h3>애널리스트 대비 남은 것 <span class="tag mono-tag">honest gaps</span></h3>
+        <div id="gaps-body"></div>
+      </article>
+    </section>
+
+    <aside class="instruments">
+      <article class="card reveal" id="card-news">
+        <h3>News radar <span class="tag d">D · evidence only</span></h3>
+        <div id="news-body"></div>
+        <p class="fine">뉴스는 토론(S4)의 증거와 이벤트 레이더로만 쓰입니다 — 스크린 점수에는 절대 반영되지 않습니다 (많이 언급되는 종목 ≠ 좋은 종목).</p>
+      </article>
+
+      <article class="card reveal" id="card-screen">
+        <h3>Screen S3 <span class="tag d">D</span></h3>
+        <div id="screen-body"></div>
+      </article>
+
+      <article class="card reveal" id="card-ledger">
+        <h3>Ledger tape <span class="tag mono-tag">append-only</span></h3>
+        <ol class="tape mono" id="ledger-tape"></ol>
+      </article>
+    </aside>
+  </main>
+
+  <footer class="foot mono reveal">
+    every number on this page came out of the real engine · LLM calls scripted for the demo · no capital moves without a human T3 token
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

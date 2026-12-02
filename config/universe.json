@@ -1,0 +1,1418 @@
+{
+ "version": "u-2026-08-02-kosdaq100-sp100",
+ "kr": [
+  {
+   "symbol": "005930",
+   "name": "Samsung Electronics",
+   "sector": "tech",
+   "dartCorpCode": "00126380",
+   "yahoo": "005930.KS"
+  },
+  {
+   "symbol": "000660",
+   "name": "SK hynix",
+   "sector": "tech",
+   "dartCorpCode": "00164779",
+   "yahoo": "000660.KS"
+  },
+  {
+   "symbol": "035420",
+   "name": "NAVER",
+   "sector": "comm",
+   "dartCorpCode": "00266961",
+   "yahoo": "035420.KS"
+  },
+  {
+   "symbol": "005380",
+   "name": "Hyundai Motor",
+   "sector": "auto",
+   "dartCorpCode": "00164742",
+   "yahoo": "005380.KS"
+  },
+  {
+   "symbol": "051910",
+   "name": "LG Chem",
+   "sector": "chem",
+   "dartCorpCode": "00356361",
+   "yahoo": "051910.KS"
+  },
+  {
+   "symbol": "005490",
+   "name": "POSCO Holdings",
+   "sector": "steel",
+   "dartCorpCode": "00155319",
+   "yahoo": "005490.KS"
+  },
+  {
+   "symbol": "105560",
+   "name": "KB Financial",
+   "sector": "fin",
+   "dartCorpCode": "00688996",
+   "yahoo": "105560.KS"
+  },
+  {
+   "symbol": "055550",
+   "name": "Shinhan Financial",
+   "sector": "fin",
+   "dartCorpCode": "00382199",
+   "yahoo": "055550.KS"
+  },
+  {
+   "symbol": "068270",
+   "name": "Celltrion",
+   "sector": "health",
+   "dartCorpCode": "00413046",
+   "yahoo": "068270.KS"
+  },
+  {
+   "symbol": "035720",
+   "name": "Kakao",
+   "sector": "comm",
+   "dartCorpCode": "00258801",
+   "yahoo": "035720.KS"
+  },
+  {
+   "symbol": "006400",
+   "name": "Samsung SDI",
+   "sector": "battery",
+   "dartCorpCode": "00126362",
+   "yahoo": "006400.KS"
+  },
+  {
+   "symbol": "066570",
+   "name": "LG Electronics",
+   "sector": "tech",
+   "dartCorpCode": "00401731",
+   "yahoo": "066570.KS"
+  },
+  {
+   "symbol": "012330",
+   "name": "Hyundai Mobis",
+   "sector": "auto",
+   "dartCorpCode": "00164788",
+   "yahoo": "012330.KS"
+  },
+  {
+   "symbol": "028260",
+   "name": "Samsung C&T",
+   "sector": "industrial",
+   "dartCorpCode": "00149655",
+   "yahoo": "028260.KS"
+  },
+  {
+   "symbol": "003550",
+   "name": "LG Corp",
+   "sector": "holding",
+   "dartCorpCode": "00120021",
+   "yahoo": "003550.KS"
+  },
+  {
+   "symbol": "196170",
+   "name": "알테오젠",
+   "sector": "우량기업부",
+   "dartCorpCode": "00989619",
+   "yahoo": "196170.KQ"
+  },
+  {
+   "symbol": "086520",
+   "name": "에코프로",
+   "sector": "중견기업부",
+   "dartCorpCode": "00536541",
+   "yahoo": "086520.KQ"
+  },
+  {
+   "symbol": "247540",
+   "name": "에코프로비엠",
+   "sector": "중견기업부",
+   "dartCorpCode": "01160363",
+   "yahoo": "247540.KQ"
+  },
+  {
+   "symbol": "277810",
+   "name": "레인보우로보틱스",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01261644",
+   "yahoo": "277810.KQ"
+  },
+  {
+   "symbol": "036930",
+   "name": "주성엔지니어링",
+   "sector": "우량기업부",
+   "dartCorpCode": "00252135",
+   "yahoo": "036930.KQ"
+  },
+  {
+   "symbol": "058470",
+   "name": "리노공업",
+   "sector": "우량기업부",
+   "dartCorpCode": "00369657",
+   "yahoo": "058470.KQ"
+  },
+  {
+   "symbol": "240810",
+   "name": "원익IPS",
+   "sector": "우량기업부",
+   "dartCorpCode": "01135941",
+   "yahoo": "240810.KQ"
+  },
+  {
+   "symbol": "028300",
+   "name": "HLB",
+   "sector": "중견기업부",
+   "dartCorpCode": "00199252",
+   "yahoo": "028300.KQ"
+  },
+  {
+   "symbol": "319660",
+   "name": "피에스케이",
+   "sector": "우량기업부",
+   "dartCorpCode": "01365825",
+   "yahoo": "319660.KQ"
+  },
+  {
+   "symbol": "298380",
+   "name": "에이비엘바이오",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01256864",
+   "yahoo": "298380.KQ"
+  },
+  {
+   "symbol": "039030",
+   "name": "이오테크닉스",
+   "sector": "우량기업부",
+   "dartCorpCode": "00246417",
+   "yahoo": "039030.KQ"
+  },
+  {
+   "symbol": "214450",
+   "name": "파마리서치",
+   "sector": "우량기업부",
+   "dartCorpCode": "00970453",
+   "yahoo": "214450.KQ"
+  },
+  {
+   "symbol": "000250",
+   "name": "삼천당제약",
+   "sector": "중견기업부",
+   "dartCorpCode": "00128546",
+   "yahoo": "000250.KQ"
+  },
+  {
+   "symbol": "141080",
+   "name": "리가켐바이오",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "00842619",
+   "yahoo": "141080.KQ"
+  },
+  {
+   "symbol": "440110",
+   "name": "파두",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01292291",
+   "yahoo": "440110.KQ"
+  },
+  {
+   "symbol": "222800",
+   "name": "심텍",
+   "sector": "중견기업부",
+   "dartCorpCode": "01095722",
+   "yahoo": "222800.KQ"
+  },
+  {
+   "symbol": "214370",
+   "name": "케어젠",
+   "sector": "벤처기업부",
+   "dartCorpCode": "00549891",
+   "yahoo": "214370.KQ"
+  },
+  {
+   "symbol": "087010",
+   "name": "펩트론",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "00415868",
+   "yahoo": "087010.KQ"
+  },
+  {
+   "symbol": "145020",
+   "name": "휴젤",
+   "sector": "우량기업부",
+   "dartCorpCode": "00888347",
+   "yahoo": "145020.KQ"
+  },
+  {
+   "symbol": "403870",
+   "name": "HPSP",
+   "sector": "우량기업부",
+   "dartCorpCode": "01288827",
+   "yahoo": "403870.KQ"
+  },
+  {
+   "symbol": "095340",
+   "name": "ISC",
+   "sector": "우량기업부",
+   "dartCorpCode": "00572905",
+   "yahoo": "095340.KQ"
+  },
+  {
+   "symbol": "108490",
+   "name": "로보티즈",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "00946030",
+   "yahoo": "108490.KQ"
+  },
+  {
+   "symbol": "214150",
+   "name": "클래시스",
+   "sector": "우량기업부",
+   "dartCorpCode": "01061327",
+   "yahoo": "214150.KQ"
+  },
+  {
+   "symbol": "084370",
+   "name": "유진테크",
+   "sector": "우량기업부",
+   "dartCorpCode": "00531014",
+   "yahoo": "084370.KQ"
+  },
+  {
+   "symbol": "095610",
+   "name": "테스",
+   "sector": "우량기업부",
+   "dartCorpCode": "00524421",
+   "yahoo": "095610.KQ"
+  },
+  {
+   "symbol": "319400",
+   "name": "현대무벡스",
+   "sector": "우량기업부",
+   "dartCorpCode": "01358463",
+   "yahoo": "319400.KQ"
+  },
+  {
+   "symbol": "347850",
+   "name": "디앤디파마텍",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01376715",
+   "yahoo": "347850.KQ"
+  },
+  {
+   "symbol": "080220",
+   "name": "제주반도체",
+   "sector": "우량기업부",
+   "dartCorpCode": "00447487",
+   "yahoo": "080220.KQ"
+  },
+  {
+   "symbol": "257720",
+   "name": "실리콘투",
+   "sector": "우량기업부",
+   "dartCorpCode": "00982023",
+   "yahoo": "257720.KQ"
+  },
+  {
+   "symbol": "031980",
+   "name": "피에스케이홀딩스",
+   "sector": "우량기업부",
+   "dartCorpCode": "00208444",
+   "yahoo": "031980.KQ"
+  },
+  {
+   "symbol": "178320",
+   "name": "서진시스템",
+   "sector": "중견기업부",
+   "dartCorpCode": "00838005",
+   "yahoo": "178320.KQ"
+  },
+  {
+   "symbol": "058610",
+   "name": "에스피지",
+   "sector": "우량기업부",
+   "dartCorpCode": "00220686",
+   "yahoo": "058610.KQ"
+  },
+  {
+   "symbol": "263750",
+   "name": "펄어비스",
+   "sector": "우량기업부",
+   "dartCorpCode": "01152470",
+   "yahoo": "263750.KQ"
+  },
+  {
+   "symbol": "131290",
+   "name": "티에스이",
+   "sector": "우량기업부",
+   "dartCorpCode": "00372226",
+   "yahoo": "131290.KQ"
+  },
+  {
+   "symbol": "310210",
+   "name": "보로노이",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01327746",
+   "yahoo": "310210.KQ"
+  },
+  {
+   "symbol": "226950",
+   "name": "올릭스",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01113718",
+   "yahoo": "226950.KQ"
+  },
+  {
+   "symbol": "005290",
+   "name": "동진쎄미켐",
+   "sector": "우량기업부",
+   "dartCorpCode": "00118804",
+   "yahoo": "005290.KQ"
+  },
+  {
+   "symbol": "067310",
+   "name": "하나마이크론",
+   "sector": "중견기업부",
+   "dartCorpCode": "00445054",
+   "yahoo": "067310.KQ"
+  },
+  {
+   "symbol": "357780",
+   "name": "솔브레인",
+   "sector": "우량기업부",
+   "dartCorpCode": "01489648",
+   "yahoo": "357780.KQ"
+  },
+  {
+   "symbol": "098460",
+   "name": "고영",
+   "sector": "우량기업부",
+   "dartCorpCode": "00579999",
+   "yahoo": "098460.KQ"
+  },
+  {
+   "symbol": "064760",
+   "name": "티씨케이",
+   "sector": "우량기업부",
+   "dartCorpCode": "00245472",
+   "yahoo": "064760.KQ"
+  },
+  {
+   "symbol": "237690",
+   "name": "에스티팜",
+   "sector": "우량기업부",
+   "dartCorpCode": "00871833",
+   "yahoo": "237690.KQ"
+  },
+  {
+   "symbol": "140410",
+   "name": "메지온",
+   "sector": "투자주의환기종목(소속부없음)",
+   "dartCorpCode": "00808022",
+   "yahoo": "140410.KQ"
+  },
+  {
+   "symbol": "140860",
+   "name": "파크시스템스",
+   "sector": "우량기업부",
+   "dartCorpCode": "00244747",
+   "yahoo": "140860.KQ"
+  },
+  {
+   "symbol": "068760",
+   "name": "셀트리온제약",
+   "sector": "우량기업부",
+   "dartCorpCode": "00541349",
+   "yahoo": "068760.KQ"
+  },
+  {
+   "symbol": "089970",
+   "name": "브이엠",
+   "sector": "우량기업부",
+   "dartCorpCode": "00544577",
+   "yahoo": "089970.KQ"
+  },
+  {
+   "symbol": "041510",
+   "name": "에스엠",
+   "sector": "우량기업부",
+   "dartCorpCode": "00260930",
+   "yahoo": "041510.KQ"
+  },
+  {
+   "symbol": "032820",
+   "name": "우리기술",
+   "sector": "벤처기업부",
+   "dartCorpCode": "00231044",
+   "yahoo": "032820.KQ"
+  },
+  {
+   "symbol": "089030",
+   "name": "테크윙",
+   "sector": "중견기업부",
+   "dartCorpCode": "00535676",
+   "yahoo": "089030.KQ"
+  },
+  {
+   "symbol": "035900",
+   "name": "JYP Ent.",
+   "sector": "우량기업부",
+   "dartCorpCode": "00258689",
+   "yahoo": "035900.KQ"
+  },
+  {
+   "symbol": "007390",
+   "name": "네이처셀",
+   "sector": "중견기업부",
+   "dartCorpCode": "00117276",
+   "yahoo": "007390.KQ"
+  },
+  {
+   "symbol": "096530",
+   "name": "씨젠",
+   "sector": "우량기업부",
+   "dartCorpCode": "00788773",
+   "yahoo": "096530.KQ"
+  },
+  {
+   "symbol": "290650",
+   "name": "엘앤씨바이오",
+   "sector": "우량기업부",
+   "dartCorpCode": "01181515",
+   "yahoo": "290650.KQ"
+  },
+  {
+   "symbol": "060370",
+   "name": "LS마린솔루션",
+   "sector": "우량기업부",
+   "dartCorpCode": "00225742",
+   "yahoo": "060370.KQ"
+  },
+  {
+   "symbol": "010170",
+   "name": "대한광통신",
+   "sector": "중견기업부",
+   "dartCorpCode": "00113261",
+   "yahoo": "010170.KQ"
+  },
+  {
+   "symbol": "420770",
+   "name": "기가비스",
+   "sector": "우량기업부",
+   "dartCorpCode": "00765569",
+   "yahoo": "420770.KQ"
+  },
+  {
+   "symbol": "083650",
+   "name": "비에이치아이",
+   "sector": "우량기업부",
+   "dartCorpCode": "00409788",
+   "yahoo": "083650.KQ"
+  },
+  {
+   "symbol": "082920",
+   "name": "비츠로셀",
+   "sector": "우량기업부",
+   "dartCorpCode": "00154718",
+   "yahoo": "082920.KQ"
+  },
+  {
+   "symbol": "131970",
+   "name": "두산테스나",
+   "sector": "우량기업부",
+   "dartCorpCode": "00563545",
+   "yahoo": "131970.KQ"
+  },
+  {
+   "symbol": "437730",
+   "name": "삼현",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "00262266",
+   "yahoo": "437730.KQ"
+  },
+  {
+   "symbol": "030530",
+   "name": "원익홀딩스",
+   "sector": "중견기업부",
+   "dartCorpCode": "00216647",
+   "yahoo": "030530.KQ"
+  },
+  {
+   "symbol": "039200",
+   "name": "오스코텍",
+   "sector": "벤처기업부",
+   "dartCorpCode": "00263654",
+   "yahoo": "039200.KQ"
+  },
+  {
+   "symbol": "218410",
+   "name": "RFHIC",
+   "sector": "우량기업부",
+   "dartCorpCode": "01078178",
+   "yahoo": "218410.KQ"
+  },
+  {
+   "symbol": "183300",
+   "name": "코미코",
+   "sector": "우량기업부",
+   "dartCorpCode": "00997812",
+   "yahoo": "183300.KQ"
+  },
+  {
+   "symbol": "078600",
+   "name": "대주전자재료",
+   "sector": "우량기업부",
+   "dartCorpCode": "00177816",
+   "yahoo": "078600.KQ"
+  },
+  {
+   "symbol": "950160",
+   "name": "코오롱티슈진",
+   "sector": "외국기업(소속부없음)",
+   "dartCorpCode": "01245062",
+   "yahoo": "950160.KQ"
+  },
+  {
+   "symbol": "003380",
+   "name": "하림지주",
+   "sector": "우량기업부",
+   "dartCorpCode": "00148364",
+   "yahoo": "003380.KQ"
+  },
+  {
+   "symbol": "043260",
+   "name": "성호전자",
+   "sector": "우량기업부",
+   "dartCorpCode": "00317210",
+   "yahoo": "043260.KQ"
+  },
+  {
+   "symbol": "166090",
+   "name": "하나머티리얼즈",
+   "sector": "우량기업부",
+   "dartCorpCode": "00660750",
+   "yahoo": "166090.KQ"
+  },
+  {
+   "symbol": "195940",
+   "name": "HK이노엔",
+   "sector": "우량기업부",
+   "dartCorpCode": "01012066",
+   "yahoo": "195940.KQ"
+  },
+  {
+   "symbol": "127120",
+   "name": "제이에스링크",
+   "sector": "벤처기업부",
+   "dartCorpCode": "00642541",
+   "yahoo": "127120.KQ"
+  },
+  {
+   "symbol": "475830",
+   "name": "오름테라퓨틱",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01658831",
+   "yahoo": "475830.KQ"
+  },
+  {
+   "symbol": "323280",
+   "name": "태성",
+   "sector": "중견기업부",
+   "dartCorpCode": "01366000",
+   "yahoo": "323280.KQ"
+  },
+  {
+   "symbol": "491000",
+   "name": "리브스메드",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01385005",
+   "yahoo": "491000.KQ"
+  },
+  {
+   "symbol": "458870",
+   "name": "씨어스",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01514227",
+   "yahoo": "458870.KQ"
+  },
+  {
+   "symbol": "031330",
+   "name": "에스에이엠티",
+   "sector": "우량기업부",
+   "dartCorpCode": "00128661",
+   "yahoo": "031330.KQ"
+  },
+  {
+   "symbol": "101490",
+   "name": "에스앤에스텍",
+   "sector": "우량기업부",
+   "dartCorpCode": "00411048",
+   "yahoo": "101490.KQ"
+  },
+  {
+   "symbol": "293490",
+   "name": "카카오게임즈",
+   "sector": "중견기업부",
+   "dartCorpCode": "01137383",
+   "yahoo": "293490.KQ"
+  },
+  {
+   "symbol": "241710",
+   "name": "코스메카코리아",
+   "sector": "우량기업부",
+   "dartCorpCode": "00763473",
+   "yahoo": "241710.KQ"
+  },
+  {
+   "symbol": "036540",
+   "name": "SFA반도체",
+   "sector": "중견기업부",
+   "dartCorpCode": "00301246",
+   "yahoo": "036540.KQ"
+  },
+  {
+   "symbol": "065350",
+   "name": "신성델타테크",
+   "sector": "우량기업부",
+   "dartCorpCode": "00136226",
+   "yahoo": "065350.KQ"
+  },
+  {
+   "symbol": "347700",
+   "name": "스피어",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01336762",
+   "yahoo": "347700.KQ"
+  },
+  {
+   "symbol": "086450",
+   "name": "동국제약",
+   "sector": "우량기업부",
+   "dartCorpCode": "00114808",
+   "yahoo": "086450.KQ"
+  },
+  {
+   "symbol": "083450",
+   "name": "GST",
+   "sector": "우량기업부",
+   "dartCorpCode": "00540863",
+   "yahoo": "083450.KQ"
+  },
+  {
+   "symbol": "085660",
+   "name": "차바이오텍",
+   "sector": "중견기업부",
+   "dartCorpCode": "00525679",
+   "yahoo": "085660.KQ"
+  },
+  {
+   "symbol": "204270",
+   "name": "제이앤티씨",
+   "sector": "중견기업부",
+   "dartCorpCode": "00447575",
+   "yahoo": "204270.KQ"
+  },
+  {
+   "symbol": "038500",
+   "name": "삼표시멘트",
+   "sector": "우량기업부",
+   "dartCorpCode": "00239639",
+   "yahoo": "038500.KQ"
+  },
+  {
+   "symbol": "213420",
+   "name": "덕산네오룩스",
+   "sector": "우량기업부",
+   "dartCorpCode": "01061558",
+   "yahoo": "213420.KQ"
+  },
+  {
+   "symbol": "090710",
+   "name": "휴림로봇",
+   "sector": "중견기업부",
+   "dartCorpCode": "00540429",
+   "yahoo": "090710.KQ"
+  },
+  {
+   "symbol": "388720",
+   "name": "유일로보틱스",
+   "sector": "벤처기업부",
+   "dartCorpCode": "01152586",
+   "yahoo": "388720.KQ"
+  },
+  {
+   "symbol": "032190",
+   "name": "다우데이타",
+   "sector": "우량기업부",
+   "dartCorpCode": "00238782",
+   "yahoo": "032190.KQ"
+  },
+  {
+   "symbol": "056190",
+   "name": "SFA",
+   "sector": "우량기업부",
+   "dartCorpCode": "00358271",
+   "yahoo": "056190.KQ"
+  },
+  {
+   "symbol": "122870",
+   "name": "와이지엔터테인먼트",
+   "sector": "우량기업부",
+   "dartCorpCode": "00613318",
+   "yahoo": "122870.KQ"
+  },
+  {
+   "symbol": "281740",
+   "name": "레이크머티리얼즈",
+   "sector": "우량기업부",
+   "dartCorpCode": "01255652",
+   "yahoo": "281740.KQ"
+  },
+  {
+   "symbol": "014620",
+   "name": "성광벤드",
+   "sector": "우량기업부",
+   "dartCorpCode": "00132318",
+   "yahoo": "014620.KQ"
+  },
+  {
+   "symbol": "232140",
+   "name": "와이씨",
+   "sector": "우량기업부",
+   "dartCorpCode": "01109539",
+   "yahoo": "232140.KQ"
+  },
+  {
+   "symbol": "099320",
+   "name": "쎄트렉아이",
+   "sector": "우량기업부",
+   "dartCorpCode": "00449254",
+   "yahoo": "099320.KQ"
+  },
+  {
+   "symbol": "417200",
+   "name": "LS머트리얼즈",
+   "sector": "중견기업부",
+   "dartCorpCode": "01528141",
+   "yahoo": "417200.KQ"
+  },
+  {
+   "symbol": "388210",
+   "name": "씨엠티엑스",
+   "sector": "벤처기업부",
+   "dartCorpCode": "01529982",
+   "yahoo": "388210.KQ"
+  },
+  {
+   "symbol": "328130",
+   "name": "루닛",
+   "sector": "기술성장기업부",
+   "dartCorpCode": "01397620",
+   "yahoo": "328130.KQ"
+  }
+ ],
+ "us": [
+  {
+   "symbol": "AAPL",
+   "sector": "tech",
+   "cik": "0000320193",
+   "yahoo": "AAPL"
+  },
+  {
+   "symbol": "MSFT",
+   "sector": "tech",
+   "cik": "0000789019",
+   "yahoo": "MSFT"
+  },
+  {
+   "symbol": "NVDA",
+   "sector": "tech",
+   "cik": "0001045810",
+   "yahoo": "NVDA"
+  },
+  {
+   "symbol": "GOOGL",
+   "sector": "comm",
+   "cik": "0001652044",
+   "yahoo": "GOOGL"
+  },
+  {
+   "symbol": "AMZN",
+   "sector": "consumer",
+   "cik": "0001018724",
+   "yahoo": "AMZN"
+  },
+  {
+   "symbol": "META",
+   "sector": "comm",
+   "cik": "0001326801",
+   "yahoo": "META"
+  },
+  {
+   "symbol": "JPM",
+   "sector": "fin",
+   "cik": "0000019617",
+   "yahoo": "JPM"
+  },
+  {
+   "symbol": "JNJ",
+   "sector": "health",
+   "cik": "0000200406",
+   "yahoo": "JNJ"
+  },
+  {
+   "symbol": "XOM",
+   "sector": "energy",
+   "cik": "0002115436",
+   "yahoo": "XOM"
+  },
+  {
+   "symbol": "PG",
+   "sector": "consumer",
+   "cik": "0000080424",
+   "yahoo": "PG"
+  },
+  {
+   "symbol": "UNH",
+   "sector": "health",
+   "cik": "0000731766",
+   "yahoo": "UNH"
+  },
+  {
+   "symbol": "V",
+   "sector": "fin",
+   "cik": "0001403161",
+   "yahoo": "V"
+  },
+  {
+   "symbol": "KO",
+   "sector": "consumer",
+   "cik": "0000021344",
+   "yahoo": "KO"
+  },
+  {
+   "symbol": "CAT",
+   "sector": "industrial",
+   "cik": "0000018230",
+   "yahoo": "CAT"
+  },
+  {
+   "symbol": "COST",
+   "sector": "consumer",
+   "cik": "0000909832",
+   "yahoo": "COST"
+  },
+  {
+   "symbol": "ABBV",
+   "sector": "health",
+   "cik": "0001551152",
+   "yahoo": "ABBV"
+  },
+  {
+   "symbol": "ABT",
+   "sector": "health",
+   "cik": "0000001800",
+   "yahoo": "ABT"
+  },
+  {
+   "symbol": "ACN",
+   "sector": "tech",
+   "cik": "0001467373",
+   "yahoo": "ACN"
+  },
+  {
+   "symbol": "ADBE",
+   "sector": "tech",
+   "cik": "0000796343",
+   "yahoo": "ADBE"
+  },
+  {
+   "symbol": "AIG",
+   "sector": "fin",
+   "cik": "0000005272",
+   "yahoo": "AIG"
+  },
+  {
+   "symbol": "AMD",
+   "sector": "tech",
+   "cik": "0000002488",
+   "yahoo": "AMD"
+  },
+  {
+   "symbol": "AMGN",
+   "sector": "health",
+   "cik": "0000318154",
+   "yahoo": "AMGN"
+  },
+  {
+   "symbol": "AMT",
+   "sector": "realestate",
+   "cik": "0001053507",
+   "yahoo": "AMT"
+  },
+  {
+   "symbol": "AVGO",
+   "sector": "tech",
+   "cik": "0001730168",
+   "yahoo": "AVGO"
+  },
+  {
+   "symbol": "AXP",
+   "sector": "fin",
+   "cik": "0000004962",
+   "yahoo": "AXP"
+  },
+  {
+   "symbol": "BA",
+   "sector": "industrial",
+   "cik": "0000012927",
+   "yahoo": "BA"
+  },
+  {
+   "symbol": "BAC",
+   "sector": "fin",
+   "cik": "0000070858",
+   "yahoo": "BAC"
+  },
+  {
+   "symbol": "BKNG",
+   "sector": "consumer",
+   "cik": "0001075531",
+   "yahoo": "BKNG"
+  },
+  {
+   "symbol": "BLK",
+   "sector": "fin",
+   "cik": "0002012383",
+   "yahoo": "BLK"
+  },
+  {
+   "symbol": "BMY",
+   "sector": "health",
+   "cik": "0000014272",
+   "yahoo": "BMY"
+  },
+  {
+   "symbol": "C",
+   "sector": "fin",
+   "cik": "0000831001",
+   "yahoo": "C"
+  },
+  {
+   "symbol": "CHTR",
+   "sector": "comm",
+   "cik": "0001091667",
+   "yahoo": "CHTR"
+  },
+  {
+   "symbol": "CL",
+   "sector": "consumer",
+   "cik": "0000021665",
+   "yahoo": "CL"
+  },
+  {
+   "symbol": "CMCSA",
+   "sector": "comm",
+   "cik": "0001166691",
+   "yahoo": "CMCSA"
+  },
+  {
+   "symbol": "COF",
+   "sector": "fin",
+   "cik": "0000927628",
+   "yahoo": "COF"
+  },
+  {
+   "symbol": "COP",
+   "sector": "energy",
+   "cik": "0001163165",
+   "yahoo": "COP"
+  },
+  {
+   "symbol": "CRM",
+   "sector": "tech",
+   "cik": "0001108524",
+   "yahoo": "CRM"
+  },
+  {
+   "symbol": "CSCO",
+   "sector": "tech",
+   "cik": "0000858877",
+   "yahoo": "CSCO"
+  },
+  {
+   "symbol": "CVS",
+   "sector": "health",
+   "cik": "0000064803",
+   "yahoo": "CVS"
+  },
+  {
+   "symbol": "CVX",
+   "sector": "energy",
+   "cik": "0000093410",
+   "yahoo": "CVX"
+  },
+  {
+   "symbol": "DE",
+   "sector": "industrial",
+   "cik": "0000315189",
+   "yahoo": "DE"
+  },
+  {
+   "symbol": "DHR",
+   "sector": "health",
+   "cik": "0000313616",
+   "yahoo": "DHR"
+  },
+  {
+   "symbol": "DIS",
+   "sector": "comm",
+   "cik": "0001744489",
+   "yahoo": "DIS"
+  },
+  {
+   "symbol": "DOW",
+   "sector": "materials",
+   "cik": "0001751788",
+   "yahoo": "DOW"
+  },
+  {
+   "symbol": "DUK",
+   "sector": "utilities",
+   "cik": "0001326160",
+   "yahoo": "DUK"
+  },
+  {
+   "symbol": "EMR",
+   "sector": "industrial",
+   "cik": "0000032604",
+   "yahoo": "EMR"
+  },
+  {
+   "symbol": "EXC",
+   "sector": "utilities",
+   "cik": "0001109357",
+   "yahoo": "EXC"
+  },
+  {
+   "symbol": "F",
+   "sector": "auto",
+   "cik": "0000037996",
+   "yahoo": "F"
+  },
+  {
+   "symbol": "FDX",
+   "sector": "industrial",
+   "cik": "0001048911",
+   "yahoo": "FDX"
+  },
+  {
+   "symbol": "GD",
+   "sector": "industrial",
+   "cik": "0000040533",
+   "yahoo": "GD"
+  },
+  {
+   "symbol": "GE",
+   "sector": "industrial",
+   "cik": "0000040545",
+   "yahoo": "GE"
+  },
+  {
+   "symbol": "GILD",
+   "sector": "health",
+   "cik": "0000882095",
+   "yahoo": "GILD"
+  },
+  {
+   "symbol": "GM",
+   "sector": "auto",
+   "cik": "0001467858",
+   "yahoo": "GM"
+  },
+  {
+   "symbol": "GS",
+   "sector": "fin",
+   "cik": "0000886982",
+   "yahoo": "GS"
+  },
+  {
+   "symbol": "HD",
+   "sector": "consumer",
+   "cik": "0000354950",
+   "yahoo": "HD"
+  },
+  {
+   "symbol": "HON",
+   "sector": "industrial",
+   "cik": "0000773840",
+   "yahoo": "HON"
+  },
+  {
+   "symbol": "IBM",
+   "sector": "tech",
+   "cik": "0000051143",
+   "yahoo": "IBM"
+  },
+  {
+   "symbol": "INTC",
+   "sector": "tech",
+   "cik": "0000050863",
+   "yahoo": "INTC"
+  },
+  {
+   "symbol": "INTU",
+   "sector": "tech",
+   "cik": "0000896878",
+   "yahoo": "INTU"
+  },
+  {
+   "symbol": "ISRG",
+   "sector": "health",
+   "cik": "0001035267",
+   "yahoo": "ISRG"
+  },
+  {
+   "symbol": "KHC",
+   "sector": "consumer",
+   "cik": "0001637459",
+   "yahoo": "KHC"
+  },
+  {
+   "symbol": "LIN",
+   "sector": "materials",
+   "cik": "0001707925",
+   "yahoo": "LIN"
+  },
+  {
+   "symbol": "LLY",
+   "sector": "health",
+   "cik": "0000059478",
+   "yahoo": "LLY"
+  },
+  {
+   "symbol": "LMT",
+   "sector": "industrial",
+   "cik": "0000936468",
+   "yahoo": "LMT"
+  },
+  {
+   "symbol": "LOW",
+   "sector": "consumer",
+   "cik": "0000060667",
+   "yahoo": "LOW"
+  },
+  {
+   "symbol": "MA",
+   "sector": "fin",
+   "cik": "0001141391",
+   "yahoo": "MA"
+  },
+  {
+   "symbol": "MCD",
+   "sector": "consumer",
+   "cik": "0000063908",
+   "yahoo": "MCD"
+  },
+  {
+   "symbol": "MDLZ",
+   "sector": "consumer",
+   "cik": "0001103982",
+   "yahoo": "MDLZ"
+  },
+  {
+   "symbol": "MDT",
+   "sector": "health",
+   "cik": "0001613103",
+   "yahoo": "MDT"
+  },
+  {
+   "symbol": "MET",
+   "sector": "fin",
+   "cik": "0001099219",
+   "yahoo": "MET"
+  },
+  {
+   "symbol": "MMM",
+   "sector": "industrial",
+   "cik": "0000066740",
+   "yahoo": "MMM"
+  },
+  {
+   "symbol": "MO",
+   "sector": "consumer",
+   "cik": "0000764180",
+   "yahoo": "MO"
+  },
+  {
+   "symbol": "MRK",
+   "sector": "health",
+   "cik": "0000310158",
+   "yahoo": "MRK"
+  },
+  {
+   "symbol": "MS",
+   "sector": "fin",
+   "cik": "0000895421",
+   "yahoo": "MS"
+  },
+  {
+   "symbol": "NEE",
+   "sector": "utilities",
+   "cik": "0000753308",
+   "yahoo": "NEE"
+  },
+  {
+   "symbol": "NFLX",
+   "sector": "comm",
+   "cik": "0001065280",
+   "yahoo": "NFLX"
+  },
+  {
+   "symbol": "NKE",
+   "sector": "consumer",
+   "cik": "0000320187",
+   "yahoo": "NKE"
+  },
+  {
+   "symbol": "ORCL",
+   "sector": "tech",
+   "cik": "0001341439",
+   "yahoo": "ORCL"
+  },
+  {
+   "symbol": "PEP",
+   "sector": "consumer",
+   "cik": "0000077476",
+   "yahoo": "PEP"
+  },
+  {
+   "symbol": "PFE",
+   "sector": "health",
+   "cik": "0000078003",
+   "yahoo": "PFE"
+  },
+  {
+   "symbol": "PLTR",
+   "sector": "tech",
+   "cik": "0001321655",
+   "yahoo": "PLTR"
+  },
+  {
+   "symbol": "PM",
+   "sector": "consumer",
+   "cik": "0001413329",
+   "yahoo": "PM"
+  },
+  {
+   "symbol": "PYPL",
+   "sector": "fin",
+   "cik": "0001633917",
+   "yahoo": "PYPL"
+  },
+  {
+   "symbol": "QCOM",
+   "sector": "tech",
+   "cik": "0000804328",
+   "yahoo": "QCOM"
+  },
+  {
+   "symbol": "RTX",
+   "sector": "industrial",
+   "cik": "0000101829",
+   "yahoo": "RTX"
+  },
+  {
+   "symbol": "SBUX",
+   "sector": "consumer",
+   "cik": "0000829224",
+   "yahoo": "SBUX"
+  },
+  {
+   "symbol": "SCHW",
+   "sector": "fin",
+   "cik": "0000316709",
+   "yahoo": "SCHW"
+  },
+  {
+   "symbol": "SO",
+   "sector": "utilities",
+   "cik": "0000092122",
+   "yahoo": "SO"
+  },
+  {
+   "symbol": "SPG",
+   "sector": "realestate",
+   "cik": "0001063761",
+   "yahoo": "SPG"
+  },
+  {
+   "symbol": "T",
+   "sector": "comm",
+   "cik": "0000732717",
+   "yahoo": "T"
+  },
+  {
+   "symbol": "TGT",
+   "sector": "consumer",
+   "cik": "0000027419",
+   "yahoo": "TGT"
+  },
+  {
+   "symbol": "TMO",
+   "sector": "health",
+   "cik": "0000097745",
+   "yahoo": "TMO"
+  },
+  {
+   "symbol": "TMUS",
+   "sector": "comm",
+   "cik": "0001283699",
+   "yahoo": "TMUS"
+  },
+  {
+   "symbol": "TSLA",
+   "sector": "auto",
+   "cik": "0001318605",
+   "yahoo": "TSLA"
+  },
+  {
+   "symbol": "TXN",
+   "sector": "tech",
+   "cik": "0000097476",
+   "yahoo": "TXN"
+  },
+  {
+   "symbol": "UNP",
+   "sector": "industrial",
+   "cik": "0000100885",
+   "yahoo": "UNP"
+  },
+  {
+   "symbol": "UPS",
+   "sector": "industrial",
+   "cik": "0001090727",
+   "yahoo": "UPS"
+  },
+  {
+   "symbol": "USB",
+   "sector": "fin",
+   "cik": "0000036104",
+   "yahoo": "USB"
+  },
+  {
+   "symbol": "VZ",
+   "sector": "comm",
+   "cik": "0000732712",
+   "yahoo": "VZ"
+  },
+  {
+   "symbol": "WFC",
+   "sector": "fin",
+   "cik": "0000072971",
+   "yahoo": "WFC"
+  },
+  {
+   "symbol": "WMT",
+   "sector": "consumer",
+   "cik": "0000104169",
+   "yahoo": "WMT"
+  }
+ ]
+}

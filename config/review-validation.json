@@ -1,0 +1,20 @@
+{
+  "validationId": "paper-review-v1",
+  "policyVersion": "limits-v1",
+  "registeredAtTs": 1786320000000,
+  "paperBookId": "paper-main",
+  "benchmarkId": "registered-market-benchmark",
+  "decisionRule": "checkpoint-policy-headroom-v1",
+  "reviewCadence": {
+    "type": "monthly"
+  },
+  "turnoverLimitPct": 10,
+  "minimumObservationHorizonMonths": 12,
+  "earlyStopCriteria": [
+    "data-integrity-breach",
+    "ledger-integrity-failure",
+    "maximum-drawdown-breach",
+    "policy-breach"
+  ],
+  "registrationHash": "3ab8d87636a9bbf9c9fb9b27c11f0d7164e71eafda91bb7136a14aabf8313b53"
+}

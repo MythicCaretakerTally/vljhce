@@ -1,0 +1,20 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Secrets never enter git (non-negotiable, inherited from the lab's paid-for lesson)
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies / build
+node_modules/
+dist/
+
+# Runtime data (ledger, stores, paper books) — never committed
+.data/
+
+# OS noise
+.DS_Store
+
+# Local-only working docs (roadmaps, drafts) — never committed
+docs/local/
+.omo/

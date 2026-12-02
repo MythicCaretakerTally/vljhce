@@ -1,0 +1,6 @@
+{
+  "bullChair": "claude-sonnet-5",
+  "bearChair": "claude-sonnet-5",
+  "orchestrator": "claude-opus-5",
+  "researchAgent": "claude-sonnet-5"
+}

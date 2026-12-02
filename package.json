@@ -1,0 +1,29 @@
+{
+  "name": "agentic-investment-pool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mid-to-low frequency investment workflow: deterministic pipeline, capability-tiered permissions, human-only capital release.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "demo:data": "tsx scripts/build-demo-data.ts",
+    "web": "python3 -m http.server 8321 -d web",
+    "ingest": "tsx scripts/ingest-real.ts",
+    "real:data": "tsx scripts/build-real-data.ts",
+    "universe": "tsx scripts/universe-build.ts"
+  },
+  "dependencies": {
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.1",
+    "typescript": "5.7.3",
+    "vitest": "3.0.4"
+  }
+}
